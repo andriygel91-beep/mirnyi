@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мирный - Profile</title>
+    <style>
+        /* Общие стили */
+        body {
+            background-color: #0a0a0a;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        
+        @keyframes rgbText {
+            0% { color: #ff0000; text-shadow: 0 0 10px #ff0000; }
+            33% { color: #00ff00; text-shadow: 0 0 10px #00ff00; }
+            66% { color: #0000ff; text-shadow: 0 0 10px #0000ff; }
+            100% { color: #ff0000; text-shadow: 0 0 10px #ff0000; }
+        }
+
+        .rgb-glow {
+            animation: rgbText 3s infinite linear;
+            font-weight: bold;
+        }
+
+        
+        .container {
+            max-width: 800px;
+            width: 90% ;
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #fff;
+            object-fit: cover;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+        }
+
+        .profile-img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Блоки разделов */
+        section {
+            background: rgba(255, 255, 255, 0.05);
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h2 {
+            margin-top: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Гиперссылка ТГ */
+        .tg-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: transparent;
+            border: 2px solid #fff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: all 0.3s;
+            font-weight: bold;
+        }
+
+        .tg-link:hover {
+            background: #fff;
+            color: #000;
+            box-shadow: 0 0 20px #fff;
+        }
+
+        /* Задержки анимации для секций */
+        section:nth-child(2) { animation-delay: 0.2s; }
+        section:nth-child(3) { animation-delay: 0.4s; }
+        section:nth-child(4) { animation-delay: 0.6s; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- ТВОЁ ФОТО -->
+        <img src="https://via.placeholder.com" alt="Мирный" class="profile-img">
+        
+        <h1 class="rgb-glow">МИРНЫЙ(писька)</h1>
+
+        <!-- КТО Я -->
+        <section>
+            <h2>Кто я</h2>
+            <p>крутой текст да. <span class="rgb-glow">Этот текст светится, я не вру.</span></p>
+        </section>
+
+        <!-- ЧЕМ ЗАНИМАЮСЬ -->
+        <section>
+            <h2>Чем занимаюсь</h2>
+            <p>крутой текст.</p>
+        </section>
+
+        <!-- ЛИЧКА -->
+        <section>
+            <h2>Личка</h2>
+            <p>ктутой текст тоже рил да пизда.</p>
+        </section>
+
+        <!-- ТВОЙ ТЕЛЕГРАМ -->
+        <a href="https://t.me" class="tg-link" target="_blank">Связаться в Telegram</a>
+    </div>
+
+</body>
+</html>
